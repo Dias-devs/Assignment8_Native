@@ -2,16 +2,17 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     id("org.jetbrains.kotlin.plugin.serialization") version "1.9.10"
+    id("com.google.gms.google-services")
 }
 
 android {
-    namespace = "com.example.assign7"
+    namespace = "com.example.assign8"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.example.assign7"
+        applicationId = "com.example.assign8"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
@@ -60,4 +61,6 @@ dependencies {
     implementation("com.squareup.okhttp3:logging-interceptor:4.11.0")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0")
+    implementation(platform("com.google.firebase:firebase-bom:34.8.0"))
+    implementation("com.google.firebase:firebase-analytics")
 }

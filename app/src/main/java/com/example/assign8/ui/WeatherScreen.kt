@@ -1,4 +1,4 @@
-package com.example.assign7.ui
+package com.example.assign8.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -12,8 +12,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.assign7.util.NetworkResult
-import com.example.assign7.viewmodel.WeatherViewModel
+import com.example.assign8.util.NetworkResult
+import com.example.assign8.viewmodel.WeatherViewModel
 
 @Composable
 fun WeatherScreen(viewModel: WeatherViewModel = viewModel()) {

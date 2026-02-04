@@ -1,4 +1,4 @@
-package com.example.assign7.data.model
+package com.example.assign8.data.model
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

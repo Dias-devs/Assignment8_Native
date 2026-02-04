@@ -1,7 +1,7 @@
-package com.example.assign7.data.repo
+package com.example.assign8.data.repo
 
-import com.example.assign7.data.model.WeatherResponse
-import com.example.assign7.data.remote.WeatherAPI
+import com.example.assign8.data.model.WeatherResponse
+import com.example.assign8.data.remote.WeatherAPI
 
 class WeatherRepo(private val api: WeatherAPI) {
     suspend fun fetchWeather(lat: Double, lon:  Double): WeatherResponse {

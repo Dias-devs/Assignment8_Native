@@ -1,6 +1,6 @@
-package com.example.assign7.data.remote
+package com.example.assign8.data.remote
 
-import com.example.assign7.data.model.WeatherResponse
+import com.example.assign8.data.model.WeatherResponse
 import retrofit2.http.GET
 import retrofit2.http.Query
 

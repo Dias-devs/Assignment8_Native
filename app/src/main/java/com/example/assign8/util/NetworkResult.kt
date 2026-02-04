@@ -1,4 +1,4 @@
-package com.example.assign7.util
+package com.example.assign8.util
 
 sealed class NetworkResult<out T> {
     object Loading : NetworkResult<Nothing>()

@@ -1,13 +1,13 @@
-package com.example.assign7.viewmodel
+package com.example.assign8.viewmodel
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.assign7.data.model.WeatherResponse
-import com.example.assign7.data.remote.Retrofit
-import com.example.assign7.data.repo.WeatherRepo
-import com.example.assign7.util.CacheManager
-import com.example.assign7.util.NetworkResult
+import com.example.assign8.data.model.WeatherResponse
+import com.example.assign8.data.remote.Retrofit
+import com.example.assign8.data.repo.WeatherRepo
+import com.example.assign8.util.CacheManager
+import com.example.assign8.util.NetworkResult
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch

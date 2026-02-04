@@ -1,4 +1,4 @@
-package com.example.assign7.data.remote
+package com.example.assign8.data.remote
 
 import kotlinx.serialization.json.Json
 import okhttp3.OkHttpClient
